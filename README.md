@@ -123,7 +123,7 @@ In Display menu, set the following options:
                 </dict>
 ```
 
-## YogaSMC Panel 2.0 Partial functions "keyboard USB"
+## REYogaSMC Partial functions "keyboard USB"
 
 ![Lenovo](./Screenshot/7.png)
 
