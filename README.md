@@ -1,7 +1,16 @@
 [![Update Artifacts and Release](https://github.com/Baio1977/Lenovo-ThinkPad-X1-Tablet-Gen3/actions/workflows/Main.yml/badge.svg)](https://github.com/Baio1977/Lenovo-ThinkPad-X1-Tablet-Gen3/actions/workflows/Main.yml)
 
-[![](https://img.shields.io/badge/EFI-Release-informational?style=flat&logo=apple&logoColor=white&color=9debeb)](https://github.com/Baio1977/EFI-Varie-Hackintosh)
-[![](https://img.shields.io/badge/Telegram-HackintoshLifeIT-informational?style=flat&logo=telegram&logoColor=white&color=5fb659)](https://t.me/HackintoshLife_it)
+<br>
+
+<a href="https://github.com/Baio1977">
+  <img src="https://img.shields.io/badge/Repositories-Baio1977-informational?style=for-the-badge&logo=apple&logoColor=white&color=2ea44f" alt="Repositories" />
+</a>
+<a href="https://t.me/Baio1977">
+  <img src="https://img.shields.io/badge/Telegram-Baio1977-informational?style=for-the-badge&logo=telegram&logoColor=white&color=26A5E4" alt="Telegram" />
+</a>
+<a href="https://paypal.me/Baio1977">
+  <img src="https://img.shields.io/badge/PayPal-Supportami-informational?style=for-the-badge&logo=paypal&logoColor=white&color=00457C" alt="PayPal" />
+</a>
 
 # Lenovo ThinkPad X1 Tablet 3°Gen Type 20KK Hackintosh MacOS Tahoe (NOT Used, PC boots but loses USB TouchPad and I2C TouchScreen functionality. NOT working, plus audio on Tahoe needs further patching.) Sequoia\Sonoma\Ventura\Monterey
 
